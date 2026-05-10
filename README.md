@@ -1,5 +1,7 @@
 # Heart Failure 30-Day Readmission Risk
 
+**Live demo:** https://heart-failure-readmission.streamlit.app/
+
 A calibrated logistic regression model that predicts the probability of 30-day
 hospital readmission for heart failure patients, served as an interactive
 Streamlit app with per-patient explanations.
